@@ -20,9 +20,10 @@ setup(
         "jsonschema",
         "json-merge-patch",
         "rfc3987",
+        "GDAL",
     ],
     extras_require={
-        "dev": ["pytest", "flake8", "black==22.3.0", "isort", "mypy", "Sphinx"]
+        "dev": ["pytest", "flake8", "black==22.8.0", "isort", "mypy", "Sphinx", "pdbpp"]
     },
     classifiers=[
         "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
